@@ -1,0 +1,30 @@
+[
+  {
+    "id": "acct-1a",
+    "name": "Account 1",
+    "balance": 10000.67,
+    "metrics": {
+      "revenue": 79854,
+      "users": 2458,
+      "growth": 10.4
+    },
+    "activity": [
+      { "title": "Invoice paid", "date": "2025-10-20", "detail": "$2,400 received" },
+      { "title": "New user signups", "date": "2025-10-18", "detail": "+120 users" }
+    ]
+  },
+  {
+    "id": "acct-1b",
+    "name": "Account 2",
+    "balance": 20252.54,
+    "metrics": {
+      "revenue": 71200,
+      "users": 580,
+      "growth": 9.1
+    },
+    "activity": [
+        { "title": "Invoice paid", "date": "2025-10-20", "detail": "$2,400 received" },
+      { "title": "New user signups", "date": "2025-10-18", "detail": "+120 users" }
+    ]
+  }
+]

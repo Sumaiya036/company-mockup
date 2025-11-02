@@ -1,0 +1,28 @@
+[
+  {
+    "id": "acct-2a",
+    "name": "Main Account",
+    "balance": 2365478.65,
+    "metrics": {
+      "revenue": 75000,
+      "users": 4100,
+      "growth": 26.8
+    },
+    "activity": [
+      { "title": "Quarterly payout", "date": "2025-09-30", "detail": "$12,000 sent" }
+    ]
+  },
+  {
+    "id": "acct-2b",
+    "name": "Secondary",
+    "balance": 4200.0,
+    "metrics": {
+      "revenue": 3000,
+      "users": 210,
+      "growth": -2.1
+    },
+    "activity": [
+        { "title": "Quarterly payout", "date": "2025-09-30", "detail": "$12,000 sent" }
+    ]
+  }
+]
